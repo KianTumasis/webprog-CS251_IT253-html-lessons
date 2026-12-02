@@ -4,80 +4,316 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Personal Introduction</title>
+<title>Kian's Personal Website</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 7px;
+    color: black;
+}
+
+.header {
+    background-color: purple;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 20px;
+}
+
+.header h1 {
+    font-size: 40px;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    margin-top: 12px;
+    gap: 15px;
+}
+
+.navigation {
+    width: 8%;
+}
+
+.navigation a {
+    display: block;
+    background-color: #29b6e6;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    margin-bottom: 8px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.navigation a:hover {
+    background-color: #0099cc;
+}
+
+.main-content {
+    width: 65%;
+    text-align: center;
+    padding: 10px;
+}
+
+.main-content h2 {
+    font-size: 36px;
+}
+
+.main-content p {
+    font-size: 20px;
+    line-height: 1.4;
+}
+
+.facts {
+    width: 27%;
+    background-color: beige;
+    border: 1px solid #00a6e6;
+    padding: 15px;
+    text-align: center;
+}
+
+.facts h2 {
+    font-size: 24px;
+}
+
+.facts li {
+    font-size: 18px;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.responsive {
+    background-color: #079bc4;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+hr {
+    margin-top: 35px;
+}
+
+.section {
+    text-align: center;
+    padding: 10px;
+}
+
+.section h2 {
+    font-size: 30px;
+}
+
+.section p {
+    font-size: 20px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 80%;
+    margin: 20px auto;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 12px;
+}
+
+th {
+    background-color: purple;
+    color: white;
+}
+
+.gallery img {
+    width: 250px;
+    margin: 10px;
+}
+
+.footer {
+    background-color: purple;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 25px;
+}
+
+@media screen and (max-width: 700px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .navigation,
+    .main-content,
+    .facts {
+        width: 100%;
+    }
+
+    .navigation a {
+        width: 100%;
+    }
+
+    .header h1 {
+        font-size: 28px;
+    }
+
+    .gallery img {
+        max-width: 100%;
+        width: 250px;
+    }
+}
+</style>
 </head>
+
 <body>
-<header>
-<h1>Welcome to my Website</h1>
+
+<header class="header">
+    <h1>Kian's Personal Website</h1>
 </header>
-<div>
-<h2>About Me:</h2>
-<p>My name is Kian Michael L. Tumasis.</p>
-<p>My nickname is Kian, and I am a BSIT student.</p>
-<p>I enjoy learning about technology and discovering new things.</p>
-<h2>Personal Information</h2>
-<table border="1" width="100%">
-<tr>
-<th>Information</th>
-<th>Details</th>
-</tr>
-<tr>
-<td>Full Name</td>
-<td>Kian Michael L. Tumasis</td>
-</tr>
-<tr>
-<td>Nickname</td>
-<td>Kian</td>
-</tr>
-<tr>
-<td>Course</td>
-<td>BSIT</td>
-</tr>
-<tr>
-<td>High School</td>
-<td>Pasay City South High School</td>
-</tr>
-</table>
-<h2>My Hobbies and Interests</h2>
-<ul>
-<li>Playing Online Games</li>
-<li>Watching Formula 1</li>
-<li>Playing Sports</li>
-<li>Watching Anime</li>
-<li>Eating Sweets</li>
-</ul>
-<h2>My Goals in Life</h2>
-<ol>
-<li>Graduate from college.</li>
-<li>Have a stable and high-paying job.</li>
-<li>Learn more about technology.</li>
-<li>Travel to different places.</li>
-</ol>
-<h2>My Expectations</h2>
-<p>
-I expect to learn how to <b>create websites</b>
-and understand how technology helps people in their
-<i>daily lives</i>.
-</p>
-<p>
-<b>
-My dream is to have enough money to buy things
-and travel anywhere.
-</b>
-</p>
-<h2>My Picture Gallery</h2>
-<img src="Image%20(1).jpg" width="300">
-<img src="Image%20(2).jpg" width="300">
-<img src="Image%20(3).jpg" width="300">
-<h2>More About Me</h2>
-<div>
-<p>
-I like eating sweets
-</p>
+
+<div class="container">
+
+    <nav class="navigation">
+        <a href="#about">About Me</a>
+        <a href="#personal">Personal Info</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#goals">My Goals</a>
+        <a href="#gallery">Gallery</a>
+    </nav>
+
+    <main class="main-content">
+        <h2>Welcome to My Website</h2>
+
+        <p>My name is Kian Michael L. Tumasis.</p>
+
+        <p>
+            I am a BSIT student who enjoys learning about
+            technology and discovering new things.
+        </p>
+
+        <p>
+            Welcome to my personal website where you can
+            learn more about me and my interests.
+        </p>
+    </main>
+
+    <aside class="facts">
+        <h2>Facts About Me:</h2>
+
+        <ul>
+            <li>My nickname is Kian.</li>
+            <li>I am a BSIT student.</li>
+            <li>I enjoy playing online games.</li>
+            <li>I like watching Formula 1 and anime.</li>
+        </ul>
+    </aside>
+
 </div>
+
+<div class="responsive">
+    Resize the browser window to see the responsive effect.
 </div>
-<footer>
-<p>Created by Kian Michael L. Tumasis | 2026</p>
+
+<hr>
+
+<section class="section" id="about">
+    <h2>About Me</h2>
+    <h3>I enjoy learning about technology and discovering new things.</h3>
+    <p>Created by Kian Michael L. Tumasis</p>
+</section>
+
+<hr>
+
+<section class="section" id="personal">
+    <h2>Personal Information</h2>
+
+    <table>
+        <tr>
+            <th>Information</th>
+            <th>Details</th>
+        </tr>
+
+        <tr>
+            <td>Full Name</td>
+            <td>Kian Michael L. Tumasis</td>
+        </tr>
+
+        <tr>
+            <td>Nickname</td>
+            <td>Kian</td>
+        </tr>
+
+        <tr>
+            <td>Course</td>
+            <td>BSIT</td>
+        </tr>
+
+        <tr>
+            <td>High School</td>
+            <td>Pasay City South High School</td>
+        </tr>
+    </table>
+</section>
+
+<hr>
+
+<section class="section" id="hobbies">
+    <h2>My Hobbies and Interests</h2>
+
+    <p>Playing Online Games</p>
+    <p>Watching Formula 1</p>
+    <p>Playing Sports</p>
+    <p>Watching Anime</p>
+    <p>Eating Sweets</p>
+</section>
+
+<hr>
+
+<section class="section" id="goals">
+    <h2>My Goals in Life</h2>
+
+    <p>1. Graduate from college.</p>
+    <p>2. Have a stable and high-paying job.</p>
+    <p>3. Learn more about technology.</p>
+    <p>4. Travel to different places.</p>
+</section>
+
+<hr>
+
+<section class="section">
+    <h2>My Expectations</h2>
+
+    <p>
+        I expect to learn how to <b>create websites</b>
+        and understand how technology helps people in their
+        <i>daily lives</i>.
+    </p>
+
+    <p>
+        <b>My dream is to have enough money to buy things
+        and travel anywhere.</b>
+    </p>
+</section>
+
+<hr>
+
+<section class="section gallery" id="gallery">
+    <h2>My Picture Gallery</h2>
+
+    <img src="Image (1).jpg" alt="My Picture 1">
+    <img src="Image (2).jpg" alt="My Picture 2">
+    <img src="Image (3).jpg" alt="My Picture 3">
+</section>
+
+<footer class="footer">
+    <p>Created by Kian Michael L. Tumasis | 2026</p>
 </footer>
+
 </body>
 </html>
