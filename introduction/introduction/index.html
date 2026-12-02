@@ -4,80 +4,444 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Personal Introduction</title>
+<title>Kian's Personal Website</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #100b19;
+    color: #f5efff;
+}
+
+/* HEADER */
+
+.header {
+    background: linear-gradient(135deg, #21112f, #351548, #1b1028);
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 1px solid #543269;
+}
+
+.header h1 {
+    font-size: 38px;
+    margin: 0 0 10px;
+    letter-spacing: 1px;
+}
+
+.header p {
+    color: #c78aff;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* NAVIGATION */
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.navigation a {
+    color: #eee3ff;
+    background-color: #30203f;
+    border: 1px solid #59406b;
+    text-decoration: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navigation a:hover {
+    background-color: #743b91;
+    border-color: #b77be0;
+    color: white;
+}
+
+/* MAIN LAYOUT */
+
+.container {
+    max-width: 1050px;
+    margin: 30px auto;
+    padding: 0 15px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.left-column,
+.right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* CONTENT CARDS */
+
+.card {
+    background-color: #21192e;
+    border: 1px solid #40304f;
+    border-radius: 10px;
+    padding: 22px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card h2 {
+    color: #c78aff;
+    font-size: 21px;
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #453450;
+}
+
+.card p {
+    color: #d7cce3;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* QUICK FACTS */
+
+.facts ul,
+.hobbies ul {
+    padding-left: 20px;
+}
+
+.facts li,
+.hobbies li {
+    color: #d7cce3;
+    padding: 7px 0;
+    font-size: 15px;
+}
+
+/* TABLE */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+th {
+    background-color: #171021;
+    color: #c78aff;
+    text-align: left;
+}
+
+th, td {
+    padding: 13px 11px;
+    border-bottom: 1px solid #40304f;
+    font-size: 14px;
+}
+
+td {
+    color: #e1d7ed;
+}
+
+/* INTERACTIVE INFO */
+
+.demo-box {
+    background-color: #151020;
+    border-left: 3px solid #ad65d8;
+    border-radius: 5px;
+    padding: 12px;
+    margin: 12px 0;
+    color: #e5d9f0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+button {
+    background-color: #793c9a;
+    color: white;
+    border: none;
+    padding: 10px 19px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+button:hover {
+    background-color: #a35ac5;
+}
+
+/* GOALS */
+
+.goals ol {
+    padding-left: 22px;
+}
+
+.goals li {
+    color: #d7cce3;
+    padding: 8px 0;
+    line-height: 1.5;
+}
+
+/* GALLERY */
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.gallery img {
+    width: 30%;
+    min-width: 130px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #67447b;
+}
+
+/* FOOTER */
+
+.footer {
+    background-color: #1c1128;
+    border-top: 1px solid #543269;
+    text-align: center;
+    padding: 22px;
+    margin-top: 30px;
+}
+
+.footer p {
+    color: #bba8ca;
+    font-size: 14px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 750px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .header h1 {
+        font-size: 28px;
+    }
+
+    .navigation {
+        gap: 8px;
+    }
+
+    .navigation a {
+        padding: 10px 13px;
+    }
+
+    .gallery img {
+        width: 100%;
+        max-width: 250px;
+    }
+}
+</style>
 </head>
+
 <body>
-<header>
-<h1>Welcome to my Website</h1>
+
+<header class="header">
+
+    <h1>Kian Michael L. Tumasis</h1>
+
+    <p>BSIT Student | Asia Pacific College</p>
+
+    <nav class="navigation">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#goals">Goals</a>
+        <a href="#gallery">Gallery</a>
+    </nav>
+
 </header>
-<div>
-<h2>About Me:</h2>
-<p>My name is Kian Michael L. Tumasis.</p>
-<p>My nickname is Kian, and I am a BSIT student.</p>
-<p>I enjoy learning about technology and discovering new things.</p>
-<h2>Personal Information</h2>
-<table border="1" width="100%">
-<tr>
-<th>Information</th>
-<th>Details</th>
-</tr>
-<tr>
-<td>Full Name</td>
-<td>Kian Michael L. Tumasis</td>
-</tr>
-<tr>
-<td>Nickname</td>
-<td>Kian</td>
-</tr>
-<tr>
-<td>Course</td>
-<td>BSIT</td>
-</tr>
-<tr>
-<td>High School</td>
-<td>Pasay City South High School</td>
-</tr>
-</table>
-<h2>My Hobbies and Interests</h2>
-<ul>
-<li>Playing Online Games</li>
-<li>Watching Formula 1</li>
-<li>Playing Sports</li>
-<li>Watching Anime</li>
-<li>Eating Sweets</li>
-</ul>
-<h2>My Goals in Life</h2>
-<ol>
-<li>Graduate from college.</li>
-<li>Have a stable and high-paying job.</li>
-<li>Learn more about technology.</li>
-<li>Travel to different places.</li>
-</ol>
-<h2>My Expectations</h2>
-<p>
-I expect to learn how to <b>create websites</b>
-and understand how technology helps people in their
-<i>daily lives</i>.
-</p>
-<p>
-<b>
-My dream is to have enough money to buy things
-and travel anywhere.
-</b>
-</p>
-<h2>My Picture Gallery</h2>
-<img src="Image%20(1).jpg" width="300">
-<img src="Image%20(2).jpg" width="300">
-<img src="Image%20(3).jpg" width="300">
-<h2>More About Me</h2>
-<div>
-<p>
-I like eating sweets
-</p>
+
+<div class="container">
+
+    <div class="left-column">
+
+        <section class="card" id="about">
+
+            <h2>About Me</h2>
+
+            <p>
+                Hi! My name is <b>Kian Michael L. Tumasis</b>,
+                but you can call me Kian. I'm currently taking
+                up Bachelor of Science in Information Technology
+                at Asia Pacific College.
+            </p>
+
+            <p>
+                I enjoy learning about technology, discovering
+                new things, and spending my free time playing
+                online games and watching Formula 1.
+            </p>
+
+        </section>
+
+        <section class="card" id="education">
+
+            <h2>Education & Background</h2>
+
+            <table>
+
+                <tr>
+                    <th>Category</th>
+                    <th>Details</th>
+                </tr>
+
+                <tr>
+                    <td>Full Name</td>
+                    <td>Kian Michael L. Tumasis</td>
+                </tr>
+
+                <tr>
+                    <td>Nickname</td>
+                    <td>Kian</td>
+                </tr>
+
+                <tr>
+                    <td>Degree</td>
+                    <td>BS in Information Technology (BSIT)</td>
+                </tr>
+
+                <tr>
+                    <td>College</td>
+                    <td>Asia Pacific College</td>
+                </tr>
+
+                <tr>
+                    <td>High School</td>
+                    <td>Pasay City South High School</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <section class="card hobbies" id="hobbies">
+
+            <h2>Hobbies & Interests</h2>
+
+            <ul>
+                <li>Playing Online Games</li>
+                <li>Watching Formula 1</li>
+                <li>Playing Sports</li>
+                <li>Watching Anime</li>
+                <li>Eating Sweets</li>
+            </ul>
+
+        </section>
+
+        <section class="card goals" id="goals">
+
+            <h2>My Goals in Life</h2>
+
+            <ol>
+                <li>Graduate from college.</li>
+                <li>Have a stable and high-paying job.</li>
+                <li>Learn more about technology.</li>
+                <li>Travel to different places.</li>
+            </ol>
+
+        </section>
+
+        <section class="card">
+
+            <h2>My Expectations</h2>
+
+            <p>
+                I expect to learn how to <b>create websites</b>
+                and understand how technology helps people
+                in their <i>daily lives</i>.
+            </p>
+
+            <p>
+                <b>
+                    My dream is to have enough money to buy
+                    things and travel anywhere.
+                </b>
+            </p>
+
+        </section>
+
+        <section class="card" id="gallery">
+
+            <h2>My Picture Gallery</h2>
+
+            <div class="gallery">
+
+                <img src="Images/Image (1).jpg" alt="My Picture 1">
+
+                <img src="Images/Image (2).jpg" alt="My Picture 2">
+
+                <img src="Images/Image (3).jpg" alt="My Picture 3">
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <div class="right-column">
+
+        <aside class="card facts">
+
+            <h2>Quick Facts</h2>
+
+            <ul>
+                <li>BSIT Student</li>
+                <li>Studies at Asia Pacific College</li>
+                <li>Interested in Technology</li>
+                <li>Enjoys Online Games</li>
+                <li>Watches Formula 1</li>
+            </ul>
+
+        </aside>
+
+        <section class="card">
+
+            <h2>Interactive Info</h2>
+
+            <div class="demo-box">
+                <p id="demo">Click the button to update this text.</p>
+            </div>
+
+            <button type="button" onclick="myFunction()">
+                Try it
+            </button>
+
+            <div class="demo-box">
+                <p id="demo2">Objects example</p>
+            </div>
+
+            <div class="demo-box">
+                <p id="demo3">Classes example</p>
+            </div>
+
+        </section>
+
+    </div>
+
 </div>
-</div>
-<footer>
-<p>Created by Kian Michael L. Tumasis | 2026</p>
+
+<footer class="footer">
+
+    <p>Created by Kian Michael L. Tumasis | 2026</p>
+
 </footer>
+
+<script src="js/myScript.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/classes.js"></script>
+
 </body>
 </html>
