@@ -19,8 +19,6 @@ body {
     color: #f5f3ff;
 }
 
-/* HEADER */
-
 .header {
     background: linear-gradient(135deg, #171329, #302052, #171329);
     text-align: center;
@@ -39,8 +37,6 @@ body {
     font-size: 16px;
     margin-bottom: 30px;
 }
-
-/* NAVIGATION */
 
 .navigation {
     display: flex;
@@ -67,8 +63,6 @@ body {
     transform: translateY(-3px);
 }
 
-/* MAIN LAYOUT */
-
 .container {
     max-width: 1150px;
     margin: 40px auto;
@@ -85,8 +79,6 @@ body {
     flex-direction: column;
     gap: 22px;
 }
-
-/* CARDS */
 
 .card {
     background: linear-gradient(145deg, #191629, #211b32);
@@ -116,8 +108,6 @@ body {
     line-height: 1.9;
 }
 
-/* LISTS */
-
 .facts ul,
 .hobbies ul {
     padding-left: 20px;
@@ -129,8 +119,6 @@ body {
     padding: 9px 0;
     font-size: 15px;
 }
-
-/* TABLE */
 
 .table-container {
     width: 100%;
@@ -158,8 +146,6 @@ th, td {
 td {
     color: #e1dbea;
 }
-
-/* INTERACTIVE INFO */
 
 .demo-box {
     background: #12101e;
@@ -190,8 +176,6 @@ button:hover {
     transform: translateY(-2px);
 }
 
-/* GOALS */
-
 .goals ol {
     padding-left: 22px;
 }
@@ -202,8 +186,6 @@ button:hover {
     line-height: 1.6;
 }
 
-/* GALLERY */
-
 .gallery {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -212,6 +194,7 @@ button:hover {
 }
 
 .gallery img {
+    display: block;
     width: 100%;
     height: 190px;
     object-fit: cover;
@@ -225,8 +208,6 @@ button:hover {
     border-color: #b18ae9;
 }
 
-/* FOOTER */
-
 .footer {
     background: #171329;
     border-top: 1px solid #40305e;
@@ -239,8 +220,6 @@ button:hover {
     color: #b9a9d0;
     font-size: 14px;
 }
-
-/* RESPONSIVE DESIGN */
 
 @media screen and (max-width: 800px) {
     .container {
@@ -317,6 +296,7 @@ button:hover {
     <div class="left-column">
 
         <section class="card" id="about">
+
             <h2>About Me</h2>
 
             <p>
@@ -331,13 +311,17 @@ button:hover {
                 new things, and spending my free time playing
                 online games and watching Formula 1.
             </p>
+
         </section>
 
         <section class="card" id="education">
+
             <h2>Education & Background</h2>
 
             <div class="table-container">
+
                 <table>
+
                     <tr>
                         <th>Category</th>
                         <th>Details</th>
@@ -367,11 +351,15 @@ button:hover {
                         <td>High School</td>
                         <td>Pasay City South High School</td>
                     </tr>
+
                 </table>
+
             </div>
+
         </section>
 
         <section class="card hobbies" id="hobbies">
+
             <h2>Hobbies & Interests</h2>
 
             <ul>
@@ -381,9 +369,11 @@ button:hover {
                 <li>Watching Anime</li>
                 <li>Eating Sweets</li>
             </ul>
+
         </section>
 
         <section class="card goals" id="goals">
+
             <h2>My Goals in Life</h2>
 
             <ol>
@@ -392,9 +382,11 @@ button:hover {
                 <li>Learn more about technology.</li>
                 <li>Travel to different places.</li>
             </ol>
+
         </section>
 
         <section class="card">
+
             <h2>My Expectations</h2>
 
             <p>
@@ -409,16 +401,23 @@ button:hover {
                     things and travel anywhere.
                 </b>
             </p>
+
         </section>
 
         <section class="card" id="gallery">
+
             <h2>My Picture Gallery</h2>
 
             <div class="gallery">
-                <img src="Images/Image (1).jpg" alt="My Picture 1">
-                <img src="Images/Image (2).jpg" alt="My Picture 2">
-                <img src="Images/Image (3).jpg" alt="My Picture 3">
+
+                <img src="./Images/Image%20(1).jpg" alt="My Picture 1">
+
+                <img src="./Images/Image%20(2).jpg" alt="My Picture 2">
+
+                <img src="./Images/Image%20(3).jpg" alt="My Picture 3">
+
             </div>
+
         </section>
 
     </div>
@@ -426,6 +425,7 @@ button:hover {
     <div class="right-column">
 
         <aside class="card facts">
+
             <h2>Quick Facts</h2>
 
             <ul>
@@ -435,9 +435,11 @@ button:hover {
                 <li>Enjoys Online Games</li>
                 <li>Watches Formula 1</li>
             </ul>
+
         </aside>
 
         <section class="card">
+
             <h2>Interactive Info</h2>
 
             <div class="demo-box">
@@ -455,6 +457,7 @@ button:hover {
             <div class="demo-box">
                 <p id="demo3">Classes example</p>
             </div>
+
         </section>
 
     </div>
@@ -462,7 +465,9 @@ button:hover {
 </div>
 
 <footer class="footer">
+
     <p>Created by Kian Michael L. Tumasis | 2026</p>
+
 </footer>
 
 <script src="js/myScript.js"></script>
