@@ -9,34 +9,35 @@
 <style>
 * {
     box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 body {
     font-family: Arial, sans-serif;
     margin: 0;
-    background-color: #100b19;
-    color: #f5efff;
+    background: #0c0b16;
+    color: #f5f3ff;
 }
 
 /* HEADER */
 
 .header {
-    background: linear-gradient(135deg, #21112f, #351548, #1b1028);
+    background: linear-gradient(135deg, #171329, #302052, #171329);
     text-align: center;
-    padding: 45px 20px;
-    border-bottom: 1px solid #543269;
+    padding: 65px 20px 35px;
+    border-bottom: 1px solid #40305e;
 }
 
 .header h1 {
-    font-size: 38px;
-    margin: 0 0 10px;
+    font-size: 40px;
+    margin: 0 0 12px;
     letter-spacing: 1px;
 }
 
 .header p {
-    color: #c78aff;
-    font-size: 15px;
-    margin-bottom: 25px;
+    color: #c4a5ff;
+    font-size: 16px;
+    margin-bottom: 30px;
 }
 
 /* NAVIGATION */
@@ -49,31 +50,32 @@ body {
 }
 
 .navigation a {
-    color: #eee3ff;
-    background-color: #30203f;
-    border: 1px solid #59406b;
+    color: #e9e1ff;
+    background: #241d38;
+    border: 1px solid #49396b;
     text-decoration: none;
-    padding: 11px 20px;
-    border-radius: 7px;
+    padding: 12px 22px;
+    border-radius: 25px;
     font-size: 14px;
     transition: 0.3s;
 }
 
 .navigation a:hover {
-    background-color: #743b91;
-    border-color: #b77be0;
+    background: #8055c9;
+    border-color: #a77bea;
     color: white;
+    transform: translateY(-3px);
 }
 
 /* MAIN LAYOUT */
 
 .container {
-    max-width: 1050px;
-    margin: 30px auto;
-    padding: 0 15px;
+    max-width: 1150px;
+    margin: 40px auto;
+    padding: 0 20px;
     display: grid;
-    grid-template-columns: 2fr 1fr;
-    gap: 20px;
+    grid-template-columns: 1.8fr 1fr;
+    gap: 25px;
     align-items: start;
 }
 
@@ -81,34 +83,40 @@ body {
 .right-column {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 22px;
 }
 
-/* CONTENT CARDS */
+/* CARDS */
 
 .card {
-    background-color: #21192e;
-    border: 1px solid #40304f;
-    border-radius: 10px;
-    padding: 22px;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    background: linear-gradient(145deg, #191629, #211b32);
+    border: 1px solid #352b4c;
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #7652a8;
+    transform: translateY(-3px);
 }
 
 .card h2 {
-    color: #c78aff;
+    color: #c6a0ff;
     font-size: 21px;
     margin-top: 0;
-    padding-bottom: 10px;
-    border-bottom: 1px solid #453450;
+    padding-bottom: 13px;
+    border-bottom: 1px solid #3c3153;
 }
 
 .card p {
-    color: #d7cce3;
+    color: #d2cce0;
     font-size: 15px;
-    line-height: 1.8;
+    line-height: 1.9;
 }
 
-/* QUICK FACTS */
+/* LISTS */
 
 .facts ul,
 .hobbies ul {
@@ -117,12 +125,17 @@ body {
 
 .facts li,
 .hobbies li {
-    color: #d7cce3;
-    padding: 7px 0;
+    color: #d2cce0;
+    padding: 9px 0;
     font-size: 15px;
 }
 
 /* TABLE */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
 
 table {
     width: 100%;
@@ -131,47 +144,50 @@ table {
 }
 
 th {
-    background-color: #171021;
-    color: #c78aff;
+    background: #302447;
+    color: #d2b6ff;
     text-align: left;
 }
 
 th, td {
-    padding: 13px 11px;
-    border-bottom: 1px solid #40304f;
+    padding: 14px 12px;
+    border-bottom: 1px solid #3c3153;
     font-size: 14px;
 }
 
 td {
-    color: #e1d7ed;
+    color: #e1dbea;
 }
 
 /* INTERACTIVE INFO */
 
 .demo-box {
-    background-color: #151020;
-    border-left: 3px solid #ad65d8;
-    border-radius: 5px;
-    padding: 12px;
-    margin: 12px 0;
-    color: #e5d9f0;
+    background: #12101e;
+    border: 1px solid #44345f;
+    border-left: 4px solid #a477e8;
+    border-radius: 9px;
+    padding: 12px 15px;
+    margin: 13px 0;
+    color: #e5d9f5;
     font-size: 14px;
     line-height: 1.6;
 }
 
 button {
-    background-color: #793c9a;
+    background: linear-gradient(135deg, #8055c9, #a16be0);
     color: white;
     border: none;
-    padding: 10px 19px;
-    border-radius: 6px;
+    padding: 12px 24px;
+    border-radius: 8px;
     cursor: pointer;
     font-size: 14px;
-    margin-bottom: 5px;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
 button:hover {
-    background-color: #a35ac5;
+    background: #b18ae9;
+    transform: translateY(-2px);
 }
 
 /* GOALS */
@@ -181,53 +197,72 @@ button:hover {
 }
 
 .goals li {
-    color: #d7cce3;
-    padding: 8px 0;
-    line-height: 1.5;
+    color: #d2cce0;
+    padding: 10px 0;
+    line-height: 1.6;
 }
 
 /* GALLERY */
 
 .gallery {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 13px;
+    margin-top: 18px;
 }
 
 .gallery img {
-    width: 30%;
-    min-width: 130px;
-    height: 170px;
+    width: 100%;
+    height: 190px;
     object-fit: cover;
-    border-radius: 8px;
-    border: 1px solid #67447b;
+    border-radius: 10px;
+    border: 2px solid #493866;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.04);
+    border-color: #b18ae9;
 }
 
 /* FOOTER */
 
 .footer {
-    background-color: #1c1128;
-    border-top: 1px solid #543269;
+    background: #171329;
+    border-top: 1px solid #40305e;
     text-align: center;
-    padding: 22px;
-    margin-top: 30px;
+    padding: 25px;
+    margin-top: 45px;
 }
 
 .footer p {
-    color: #bba8ca;
+    color: #b9a9d0;
     font-size: 14px;
 }
 
 /* RESPONSIVE DESIGN */
 
-@media screen and (max-width: 750px) {
+@media screen and (max-width: 800px) {
     .container {
         grid-template-columns: 1fr;
     }
 
     .header h1 {
-        font-size: 28px;
+        font-size: 30px;
+    }
+
+    .gallery img {
+        height: 160px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .header {
+        padding: 45px 15px 30px;
+    }
+
+    .header h1 {
+        font-size: 25px;
     }
 
     .navigation {
@@ -235,12 +270,25 @@ button:hover {
     }
 
     .navigation a {
-        padding: 10px 13px;
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+
+    .container {
+        padding: 0 13px;
+        margin: 25px auto;
+    }
+
+    .card {
+        padding: 19px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
     }
 
     .gallery img {
-        width: 100%;
-        max-width: 250px;
+        height: 220px;
     }
 }
 </style>
@@ -269,7 +317,6 @@ button:hover {
     <div class="left-column">
 
         <section class="card" id="about">
-
             <h2>About Me</h2>
 
             <p>
@@ -284,51 +331,47 @@ button:hover {
                 new things, and spending my free time playing
                 online games and watching Formula 1.
             </p>
-
         </section>
 
         <section class="card" id="education">
-
             <h2>Education & Background</h2>
 
-            <table>
+            <div class="table-container">
+                <table>
+                    <tr>
+                        <th>Category</th>
+                        <th>Details</th>
+                    </tr>
 
-                <tr>
-                    <th>Category</th>
-                    <th>Details</th>
-                </tr>
+                    <tr>
+                        <td>Full Name</td>
+                        <td>Kian Michael L. Tumasis</td>
+                    </tr>
 
-                <tr>
-                    <td>Full Name</td>
-                    <td>Kian Michael L. Tumasis</td>
-                </tr>
+                    <tr>
+                        <td>Nickname</td>
+                        <td>Kian</td>
+                    </tr>
 
-                <tr>
-                    <td>Nickname</td>
-                    <td>Kian</td>
-                </tr>
+                    <tr>
+                        <td>Degree</td>
+                        <td>BS in Information Technology (BSIT)</td>
+                    </tr>
 
-                <tr>
-                    <td>Degree</td>
-                    <td>BS in Information Technology (BSIT)</td>
-                </tr>
+                    <tr>
+                        <td>College</td>
+                        <td>Asia Pacific College</td>
+                    </tr>
 
-                <tr>
-                    <td>College</td>
-                    <td>Asia Pacific College</td>
-                </tr>
-
-                <tr>
-                    <td>High School</td>
-                    <td>Pasay City South High School</td>
-                </tr>
-
-            </table>
-
+                    <tr>
+                        <td>High School</td>
+                        <td>Pasay City South High School</td>
+                    </tr>
+                </table>
+            </div>
         </section>
 
         <section class="card hobbies" id="hobbies">
-
             <h2>Hobbies & Interests</h2>
 
             <ul>
@@ -338,11 +381,9 @@ button:hover {
                 <li>Watching Anime</li>
                 <li>Eating Sweets</li>
             </ul>
-
         </section>
 
         <section class="card goals" id="goals">
-
             <h2>My Goals in Life</h2>
 
             <ol>
@@ -351,11 +392,9 @@ button:hover {
                 <li>Learn more about technology.</li>
                 <li>Travel to different places.</li>
             </ol>
-
         </section>
 
         <section class="card">
-
             <h2>My Expectations</h2>
 
             <p>
@@ -370,23 +409,16 @@ button:hover {
                     things and travel anywhere.
                 </b>
             </p>
-
         </section>
 
         <section class="card" id="gallery">
-
             <h2>My Picture Gallery</h2>
 
             <div class="gallery">
-
                 <img src="Images/Image (1).jpg" alt="My Picture 1">
-
                 <img src="Images/Image (2).jpg" alt="My Picture 2">
-
                 <img src="Images/Image (3).jpg" alt="My Picture 3">
-
             </div>
-
         </section>
 
     </div>
@@ -394,7 +426,6 @@ button:hover {
     <div class="right-column">
 
         <aside class="card facts">
-
             <h2>Quick Facts</h2>
 
             <ul>
@@ -404,11 +435,9 @@ button:hover {
                 <li>Enjoys Online Games</li>
                 <li>Watches Formula 1</li>
             </ul>
-
         </aside>
 
         <section class="card">
-
             <h2>Interactive Info</h2>
 
             <div class="demo-box">
@@ -426,7 +455,6 @@ button:hover {
             <div class="demo-box">
                 <p id="demo3">Classes example</p>
             </div>
-
         </section>
 
     </div>
@@ -434,9 +462,7 @@ button:hover {
 </div>
 
 <footer class="footer">
-
     <p>Created by Kian Michael L. Tumasis | 2026</p>
-
 </footer>
 
 <script src="js/myScript.js"></script>
