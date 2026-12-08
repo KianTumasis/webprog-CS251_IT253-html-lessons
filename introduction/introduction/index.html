@@ -22,8 +22,6 @@ body {
     color: #f2efff;
 }
 
-/* HEADER */
-
 .header {
     position: relative;
     overflow: hidden;
@@ -76,8 +74,6 @@ body {
     margin-bottom: 35px;
 }
 
-/* NAVIGATION */
-
 .navigation {
     position: relative;
     z-index: 1;
@@ -105,8 +101,6 @@ body {
     transform: translateY(-3px);
 }
 
-/* MAIN LAYOUT */
-
 .container {
     max-width: 1150px;
     margin: 45px auto;
@@ -123,8 +117,6 @@ body {
     flex-direction: column;
     gap: 23px;
 }
-
-/* CONTENT CARDS */
 
 .card {
     background: linear-gradient(145deg, rgba(21, 25, 51, 0.96), rgba(19, 17, 42, 0.96));
@@ -156,8 +148,6 @@ body {
     line-height: 1.9;
 }
 
-/* QUICK FACTS AND HOBBIES */
-
 .facts ul,
 .hobbies ul {
     padding-left: 20px;
@@ -174,8 +164,6 @@ body {
 .hobbies li::marker {
     color: #8585ed;
 }
-
-/* TABLE */
 
 .table-container {
     width: 100%;
@@ -203,8 +191,6 @@ th, td {
 td {
     color: #d9d9ed;
 }
-
-/* INTERACTIVE INFO */
 
 .demo-box {
     background: rgba(9, 14, 34, 0.85);
@@ -236,8 +222,6 @@ button:hover {
     transform: translateY(-2px);
 }
 
-/* GOALS */
-
 .goals ol {
     padding-left: 22px;
 }
@@ -251,8 +235,6 @@ button:hover {
 .goals li::marker {
     color: #9291ff;
 }
-
-/* GALLERY */
 
 .gallery {
     display: grid;
@@ -278,8 +260,6 @@ button:hover {
     box-shadow: 0 0 20px rgba(116, 109, 255, 0.45);
 }
 
-/* FOOTER */
-
 .footer {
     background: linear-gradient(120deg, #11142c, #20173c, #101d38);
     border-top: 1px solid #45477e;
@@ -293,8 +273,6 @@ button:hover {
     font-size: 14px;
     letter-spacing: 1px;
 }
-
-/* RESPONSIVE DESIGN */
 
 @media screen and (max-width: 800px) {
     .container {
@@ -355,9 +333,7 @@ button:hover {
 <body>
 
 <header class="header">
-
     <h1>Kian Michael L. Tumasis</h1>
-
     <p>BSIT Student | Asia Pacific College</p>
 
     <nav class="navigation">
@@ -367,7 +343,6 @@ button:hover {
         <a href="#goals">Goals</a>
         <a href="#gallery">Gallery</a>
     </nav>
-
 </header>
 
 <div class="container">
@@ -375,72 +350,55 @@ button:hover {
     <div class="left-column">
 
         <section class="card" id="about">
-
             <h2>About Me</h2>
-
             <p>
                 Hi! My name is <b>Kian Michael L. Tumasis</b>,
                 but you can call me Kian. I'm currently taking
                 up Bachelor of Science in Information Technology
                 at Asia Pacific College.
             </p>
-
             <p>
                 I enjoy learning about technology, discovering
                 new things, and spending my free time playing
                 online games and watching Formula 1.
             </p>
-
         </section>
 
         <section class="card" id="education">
-
             <h2>Education & Background</h2>
 
             <div class="table-container">
-
                 <table>
-
                     <tr>
                         <th>Category</th>
                         <th>Details</th>
                     </tr>
-
                     <tr>
                         <td>Full Name</td>
                         <td>Kian Michael L. Tumasis</td>
                     </tr>
-
                     <tr>
                         <td>Nickname</td>
                         <td>Kian</td>
                     </tr>
-
                     <tr>
                         <td>Degree</td>
                         <td>BS in Information Technology (BSIT)</td>
                     </tr>
-
                     <tr>
                         <td>College</td>
                         <td>Asia Pacific College</td>
                     </tr>
-
                     <tr>
                         <td>High School</td>
                         <td>Pasay City South High School</td>
                     </tr>
-
                 </table>
-
             </div>
-
         </section>
 
         <section class="card hobbies" id="hobbies">
-
             <h2>Hobbies & Interests</h2>
-
             <ul>
                 <li>Playing Online Games</li>
                 <li>Watching Formula 1</li>
@@ -448,55 +406,40 @@ button:hover {
                 <li>Watching Anime</li>
                 <li>Eating Sweets</li>
             </ul>
-
         </section>
 
         <section class="card goals" id="goals">
-
             <h2>My Goals in Life</h2>
-
             <ol>
                 <li>Graduate from college.</li>
                 <li>Have a stable and high-paying job.</li>
                 <li>Learn more about technology.</li>
                 <li>Travel to different places.</li>
             </ol>
-
         </section>
 
         <section class="card">
-
             <h2>My Expectations</h2>
-
             <p>
                 I expect to learn how to <b>create websites</b>
                 and understand how technology helps people
                 in their <i>daily lives</i>.
             </p>
-
             <p>
                 <b>
                     My dream is to have enough money to buy
                     things and travel anywhere.
                 </b>
             </p>
-
         </section>
 
         <section class="card" id="gallery">
-
             <h2>My Picture Gallery</h2>
-
             <div class="gallery">
-
-                <img src="./Images/Image%20(1).jpg" alt="My Picture 1">
-
-                <img src="./Images/Image%20(2).jpg" alt="My Picture 2">
-
-                <img src="./Images/Image%20(3).jpg" alt="My Picture 3">
-
+                <img src="Image%20(1).jpg" alt="My Picture 1">
+                <img src="Image%20(2).jpg" alt="My Picture 2">
+                <img src="Image%20(3).jpg" alt="My Picture 3">
             </div>
-
         </section>
 
     </div>
@@ -504,9 +447,7 @@ button:hover {
     <div class="right-column">
 
         <aside class="card facts">
-
             <h2>Quick Facts</h2>
-
             <ul>
                 <li>BSIT Student</li>
                 <li>Studies at Asia Pacific College</li>
@@ -514,11 +455,9 @@ button:hover {
                 <li>Enjoys Online Games</li>
                 <li>Watches Formula 1</li>
             </ul>
-
         </aside>
 
         <section class="card">
-
             <h2>Interactive Info</h2>
 
             <div class="demo-box">
@@ -536,7 +475,6 @@ button:hover {
             <div class="demo-box">
                 <p id="demo3">Classes example</p>
             </div>
-
         </section>
 
     </div>
@@ -544,9 +482,7 @@ button:hover {
 </div>
 
 <footer class="footer">
-
     <p>Created by Kian Michael L. Tumasis | 2026</p>
-
 </footer>
 
 <script src="js/myScript.js"></script>
