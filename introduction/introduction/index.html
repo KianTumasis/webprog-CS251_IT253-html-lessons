@@ -15,57 +15,101 @@
 body {
     font-family: Arial, sans-serif;
     margin: 0;
-    background: #0c0b16;
-    color: #f5f3ff;
+    background:
+        radial-gradient(ellipse at 15% 10%, rgba(68, 45, 145, 0.22), transparent 40%),
+        radial-gradient(ellipse at 85% 45%, rgba(30, 90, 170, 0.16), transparent 40%),
+        #080b18;
+    color: #f2efff;
 }
 
+/* HEADER */
+
 .header {
-    background: linear-gradient(135deg, #171329, #302052, #171329);
+    position: relative;
+    overflow: hidden;
     text-align: center;
-    padding: 65px 20px 35px;
-    border-bottom: 1px solid #40305e;
+    padding: 85px 20px 45px;
+    background:
+        linear-gradient(120deg, rgba(17, 19, 55, 0.96), rgba(50, 27, 91, 0.92), rgba(12, 35, 75, 0.96));
+    border-bottom: 1px solid #51418a;
+}
+
+.header::before {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: #6544c9;
+    filter: blur(150px);
+    opacity: 0.22;
+    top: -250px;
+    left: 10%;
+}
+
+.header::after {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: #287edb;
+    filter: blur(150px);
+    opacity: 0.2;
+    bottom: -250px;
+    right: 10%;
 }
 
 .header h1 {
-    font-size: 40px;
-    margin: 0 0 12px;
-    letter-spacing: 1px;
+    position: relative;
+    z-index: 1;
+    font-size: 42px;
+    letter-spacing: 2px;
+    margin: 0 0 15px;
+    text-shadow: 0 0 20px rgba(146, 116, 255, 0.5);
 }
 
 .header p {
-    color: #c4a5ff;
+    position: relative;
+    z-index: 1;
+    color: #b9b9ff;
     font-size: 16px;
-    margin-bottom: 30px;
+    letter-spacing: 2px;
+    margin-bottom: 35px;
 }
 
+/* NAVIGATION */
+
 .navigation {
+    position: relative;
+    z-index: 1;
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 13px;
 }
 
 .navigation a {
-    color: #e9e1ff;
-    background: #241d38;
-    border: 1px solid #49396b;
+    color: #e4e4ff;
+    background: rgba(22, 28, 65, 0.75);
+    border: 1px solid #55519a;
     text-decoration: none;
-    padding: 12px 22px;
-    border-radius: 25px;
+    padding: 12px 23px;
+    border-radius: 30px;
     font-size: 14px;
     transition: 0.3s;
 }
 
 .navigation a:hover {
-    background: #8055c9;
-    border-color: #a77bea;
-    color: white;
+    background: linear-gradient(120deg, #6546b9, #286ac0);
+    border-color: #a6a1ff;
+    box-shadow: 0 0 18px rgba(113, 105, 255, 0.55);
     transform: translateY(-3px);
 }
 
+/* MAIN LAYOUT */
+
 .container {
     max-width: 1150px;
-    margin: 40px auto;
+    margin: 45px auto;
     padding: 0 20px;
     display: grid;
     grid-template-columns: 1.8fr 1fr;
@@ -77,36 +121,42 @@ body {
 .right-column {
     display: flex;
     flex-direction: column;
-    gap: 22px;
+    gap: 23px;
 }
 
+/* CONTENT CARDS */
+
 .card {
-    background: linear-gradient(145deg, #191629, #211b32);
-    border: 1px solid #352b4c;
+    background: linear-gradient(145deg, rgba(21, 25, 51, 0.96), rgba(19, 17, 42, 0.96));
+    border: 1px solid #353963;
     border-radius: 14px;
     padding: 25px;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
     transition: 0.3s;
 }
 
 .card:hover {
-    border-color: #7652a8;
+    border-color: #7166c5;
+    box-shadow: 0 8px 30px rgba(76, 77, 185, 0.15);
     transform: translateY(-3px);
 }
 
 .card h2 {
-    color: #c6a0ff;
+    color: #a9a5ff;
     font-size: 21px;
     margin-top: 0;
-    padding-bottom: 13px;
-    border-bottom: 1px solid #3c3153;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #383c69;
+    letter-spacing: 0.5px;
 }
 
 .card p {
-    color: #d2cce0;
+    color: #d0d1e8;
     font-size: 15px;
     line-height: 1.9;
 }
+
+/* QUICK FACTS AND HOBBIES */
 
 .facts ul,
 .hobbies ul {
@@ -115,10 +165,17 @@ body {
 
 .facts li,
 .hobbies li {
-    color: #d2cce0;
+    color: #d0d1e8;
     padding: 9px 0;
     font-size: 15px;
 }
+
+.facts li::marker,
+.hobbies li::marker {
+    color: #8585ed;
+}
+
+/* TABLE */
 
 .table-container {
     width: 100%;
@@ -132,38 +189,40 @@ table {
 }
 
 th {
-    background: #302447;
-    color: #d2b6ff;
+    background: #25274e;
+    color: #b6b4ff;
     text-align: left;
 }
 
 th, td {
     padding: 14px 12px;
-    border-bottom: 1px solid #3c3153;
+    border-bottom: 1px solid #383c69;
     font-size: 14px;
 }
 
 td {
-    color: #e1dbea;
+    color: #d9d9ed;
 }
 
+/* INTERACTIVE INFO */
+
 .demo-box {
-    background: #12101e;
-    border: 1px solid #44345f;
-    border-left: 4px solid #a477e8;
+    background: rgba(9, 14, 34, 0.85);
+    border: 1px solid #3c467a;
+    border-left: 4px solid #8173ed;
     border-radius: 9px;
     padding: 12px 15px;
     margin: 13px 0;
-    color: #e5d9f5;
+    color: #dce0ff;
     font-size: 14px;
     line-height: 1.6;
 }
 
 button {
-    background: linear-gradient(135deg, #8055c9, #a16be0);
+    background: linear-gradient(120deg, #6248b7, #286ebc);
     color: white;
-    border: none;
-    padding: 12px 24px;
+    border: 1px solid #7775d8;
+    padding: 12px 25px;
     border-radius: 8px;
     cursor: pointer;
     font-size: 14px;
@@ -172,19 +231,28 @@ button {
 }
 
 button:hover {
-    background: #b18ae9;
+    background: linear-gradient(120deg, #8064dc, #398ee0);
+    box-shadow: 0 0 18px rgba(104, 116, 255, 0.5);
     transform: translateY(-2px);
 }
+
+/* GOALS */
 
 .goals ol {
     padding-left: 22px;
 }
 
 .goals li {
-    color: #d2cce0;
+    color: #d0d1e8;
     padding: 10px 0;
     line-height: 1.6;
 }
+
+.goals li::marker {
+    color: #9291ff;
+}
+
+/* GALLERY */
 
 .gallery {
     display: grid;
@@ -199,27 +267,34 @@ button:hover {
     height: 190px;
     object-fit: cover;
     border-radius: 10px;
-    border: 2px solid #493866;
+    border: 1px solid #55559c;
+    box-shadow: 0 0 12px rgba(83, 86, 190, 0.15);
     transition: 0.3s;
 }
 
 .gallery img:hover {
     transform: scale(1.04);
-    border-color: #b18ae9;
+    border-color: #a49aff;
+    box-shadow: 0 0 20px rgba(116, 109, 255, 0.45);
 }
 
+/* FOOTER */
+
 .footer {
-    background: #171329;
-    border-top: 1px solid #40305e;
+    background: linear-gradient(120deg, #11142c, #20173c, #101d38);
+    border-top: 1px solid #45477e;
     text-align: center;
     padding: 25px;
     margin-top: 45px;
 }
 
 .footer p {
-    color: #b9a9d0;
+    color: #a9acd2;
     font-size: 14px;
+    letter-spacing: 1px;
 }
+
+/* RESPONSIVE DESIGN */
 
 @media screen and (max-width: 800px) {
     .container {
@@ -227,7 +302,7 @@ button:hover {
     }
 
     .header h1 {
-        font-size: 30px;
+        font-size: 32px;
     }
 
     .gallery img {
@@ -237,11 +312,15 @@ button:hover {
 
 @media screen and (max-width: 500px) {
     .header {
-        padding: 45px 15px 30px;
+        padding: 55px 15px 35px;
     }
 
     .header h1 {
         font-size: 25px;
+    }
+
+    .header p {
+        font-size: 13px;
     }
 
     .navigation {
