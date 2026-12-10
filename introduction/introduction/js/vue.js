@@ -5,7 +5,7 @@ createApp({
     data() {
         return {
             selectedImage: null
-        }
+        };
     },
 
     methods: {
@@ -17,5 +17,4 @@ createApp({
             this.selectedImage = null;
         }
     }
-
 }).mount("#app");
