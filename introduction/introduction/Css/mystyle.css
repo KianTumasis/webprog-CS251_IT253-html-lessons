@@ -1,3 +1,184 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #100d16;
+    color: #eeeaf5;
+    line-height: 1.7;
+}
+
+#app {
+    width: 100%;
+    overflow: hidden;
+}
+
+main {
+    width: 90%;
+    max-width: 950px;
+    margin: auto;
+}
+
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: #181320;
+    border-bottom: 1px solid #30243f;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #c69aff;
+}
+
+.navigation {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.navigation a {
+    color: #ddd5e9;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navigation a:hover {
+    color: #c69aff;
+}
+
+
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.subtitle {
+    color: #b77aff;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.hero h1 span {
+    color: #b77aff;
+}
+
+.hero > p:last-child {
+    color: #aaa2b8;
+}
+
+
+.card {
+    background: #191521;
+    border: 1px solid #30243f;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 25px;
+}
+
+.card h2 {
+    color: #c69aff;
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+.card p {
+    color: #d0cbd8;
+    margin-bottom: 12px;
+}
+
+
+
+.education-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.education-list span,
+.favorites span {
+    color: #b77aff;
+    font-size: 13px;
+}
+
+.education-list p,
+.favorites p {
+    color: #eeeaf5;
+    margin-top: 4px;
+}
+
+
+
+.hobby-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hobby-list span {
+    background: #292036;
+    border: 1px solid #49335e;
+    color: #d8baff;
+    padding: 9px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+
+
+.goal-list {
+    padding-left: 22px;
+}
+
+.goal-list li {
+    color: #d0cbd8;
+    margin-bottom: 10px;
+}
+
+
+.interactive-info button {
+    background: #8955bd;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.interactive-info button:hover {
+    background: #a875db;
+}
+
+.favorites {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #30243f;
+}
+
 
 
 .gallery-description {
@@ -101,12 +282,54 @@
     top: 10px;
     right: 10px;
     z-index: 2;
+    background: #8955bd;
+    color: white;
+    border: none;
+    padding: 8px 13px;
+    border-radius: 5px;
+    cursor: pointer;
 }
 
 
 
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #181320;
+    border-top: 1px solid #30243f;
+    color: #aaa2b8;
+    font-size: 13px;
+}
 
-@media (max-width: 500px) {
+
+
+@media (max-width: 650px) {
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navigation {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 70px 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .education-list {
+        grid-template-columns: 1fr;
+    }
+
+    .favorites {
+        grid-template-columns: 1fr;
+    }
 
     .gallery {
         grid-template-columns: 1fr;
@@ -116,4 +339,7 @@
         height: 200px;
     }
 
+    .card {
+        padding: 20px;
+    }
 }
