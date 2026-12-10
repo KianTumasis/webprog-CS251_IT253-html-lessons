@@ -318,3 +318,59 @@ button:hover {
         height: 220px;
     }
 }
+
+
+/* Interactive Info */
+
+.interactive-info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.interactive-message,
+.info-item {
+    background: #0b1024;
+    border: 1px solid #383b70;
+    border-left: 4px solid #9275ff;
+    border-radius: 10px;
+    padding: 18px;
+    transition: 0.3s ease;
+}
+
+.interactive-message:hover,
+.info-item:hover {
+    transform: translateY(-4px);
+    border-color: #a18aff;
+    box-shadow: 0 5px 15px rgba(130, 100, 255, 0.15);
+}
+
+.interactive-message h3,
+.info-item h3 {
+    color: #a99aff;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.interactive-message p,
+.info-item p {
+    color: #e0e0f0;
+    line-height: 1.6;
+}
+
+.interactive-message button {
+    background: linear-gradient(135deg, #8055d9, #2875c7);
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 11px 22px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.interactive-message button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(130, 100, 255, 0.3);
+}
