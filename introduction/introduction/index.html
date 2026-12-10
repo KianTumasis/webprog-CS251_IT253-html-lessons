@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -98,7 +99,10 @@
             <h2>Interactive Info</h2>
 
             <p id="demo">Welcome to Kian's Personal Website!</p>
-            <button type="button" onclick="myFunction()">Click Me</button>
+
+            <button type="button" onclick="myFunction()">
+                Click Me
+            </button>
 
             <div class="favorites">
                 <div>
@@ -136,11 +140,15 @@
             </div>
         </section>
 
-        <div v-if="selectedImage" class="image-modal"
+        <div v-if="selectedImage"
+             class="image-modal"
              @click.self="closeImage">
 
-            <button class="close-button" @click="closeImage">X</button>
-            <img :src="selectedImage" alt="Selected Gallery Image">
+            <button class="close-button"
+                    @click="closeImage">X</button>
+
+            <img :src="selectedImage"
+                 alt="Selected Gallery Image">
 
         </div>
 
@@ -156,8 +164,16 @@
 <script src="js/objects.js"></script>
 <script src="js/classes.js"></script>
 <script src="js/script.js"></script>
+
 <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
 <script src="js/vue.js"></script>
+
+<script>
+    function myFunction() {
+        document.getElementById("demo").innerHTML =
+            "Thanks for visiting Kian's Personal Website!";
+    }
+</script>
 
 </body>
 </html>
