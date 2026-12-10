@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,33 +8,37 @@
 </head>
 
 <body>
+<div id="app">
 
-<header class="header">
-    <h1>Kian Michael L. Tumasis</h1>
-    <p>BSIT Student | Asia Pacific College</p>
+    <header class="header">
+        <div class="logo">KT</div>
 
-    <nav class="navigation">
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#hobbies">Hobbies</a>
-        <a href="#goals">Goals</a>
-        <a href="#gallery">Gallery</a>
-    </nav>
-</header>
+        <nav class="navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#hobbies">Hobbies</a>
+            <a href="#goals">Goals</a>
+            <a href="#gallery">Gallery</a>
+        </nav>
+    </header>
 
-<div class="container">
+    <main>
 
-    <div class="left-column">
+        <section id="home" class="hero">
+            <p class="subtitle">WELCOME TO MY WEBSITE</p>
+            <h1>Kian Michael <span>L. Tumasis</span></h1>
+            <p>BSIT Student | Asia Pacific College</p>
+        </section>
 
-        <section class="card" id="about">
+        <section id="about" class="card about">
             <h2>About Me</h2>
             <p>
-                Hi! My name is <b>Kian Michael L. Tumasis</b>,
+                Hi! My name is Kian Michael L. Tumasis,
                 but you can call me Kian. I'm currently taking
                 up Bachelor of Science in Information Technology
                 at Asia Pacific College.
             </p>
-
             <p>
                 I enjoy learning about technology, discovering
                 new things, and spending my free time playing
@@ -43,51 +46,34 @@
             </p>
         </section>
 
-        <section class="card" id="education">
+        <section id="education" class="card">
             <h2>Education & Background</h2>
 
-            <table>
-                <tr>
-                    <th>Category</th>
-                    <th>Details</th>
-                </tr>
-                <tr>
-                    <td>Full Name</td>
-                    <td>Kian Michael L. Tumasis</td>
-                </tr>
-                <tr>
-                    <td>Nickname</td>
-                    <td>Kian</td>
-                </tr>
-                <tr>
-                    <td>Degree</td>
-                    <td>BS in Information Technology (BSIT)</td>
-                </tr>
-                <tr>
-                    <td>College</td>
-                    <td>Asia Pacific College</td>
-                </tr>
-                <tr>
-                    <td>High School</td>
-                    <td>Pasay City South High School</td>
-                </tr>
-            </table>
+            <div class="education-list">
+                <div><span>Full Name</span><p>Kian Michael L. Tumasis</p></div>
+                <div><span>Nickname</span><p>Kian</p></div>
+                <div><span>Degree</span><p>BS in Information Technology (BSIT)</p></div>
+                <div><span>College</span><p>Asia Pacific College</p></div>
+                <div><span>High School</span><p>Pasay City South High School</p></div>
+            </div>
         </section>
 
-        <section class="card hobbies" id="hobbies">
+        <section id="hobbies" class="card">
             <h2>Hobbies & Interests</h2>
-            <ul>
-                <li>Playing Online Games</li>
-                <li>Watching Formula 1</li>
-                <li>Playing Sports</li>
-                <li>Watching Anime</li>
-                <li>Eating Sweets</li>
-            </ul>
+
+            <div class="hobby-list">
+                <span>Online Games</span>
+                <span>Formula 1</span>
+                <span>Sports</span>
+                <span>Anime</span>
+                <span>Eating Sweets</span>
+            </div>
         </section>
 
-        <section class="card goals" id="goals">
+        <section id="goals" class="card">
             <h2>My Goals in Life</h2>
-            <ol>
+
+            <ol class="goal-list">
                 <li>Graduate from college.</li>
                 <li>Have a stable and high-paying job.</li>
                 <li>Learn more about technology.</li>
@@ -98,91 +84,80 @@
         <section class="card">
             <h2>My Expectations</h2>
             <p>
-                I expect to learn how to <b>create websites</b>
+                I expect to learn how to create websites
                 and understand how technology helps people
-                in their <i>daily lives</i>.
+                in their daily lives.
             </p>
-
             <p>
-                <b>
-                    My dream is to have enough money to buy
-                    things and travel anywhere.
-                </b>
+                My dream is to have enough money to buy
+                things I want and travel anywhere.
             </p>
         </section>
-
-        <section class="card" id="gallery">
-            <h2>My Picture Gallery</h2>
-            <div class="gallery">
-                <img src="Image%20(1).jpg" alt="My Picture 1">
-                <img src="Image%20(2).jpg" alt="My Picture 2">
-                <img src="Image%20(3).jpg" alt="My Picture 3">
-            </div>
-        </section>
-
-    </div>
-
-    <div class="right-column">
-
-        <aside class="card facts">
-            <h2>Quick Facts</h2>
-            <ul>
-                <li>BSIT Student</li>
-                <li>Studies at Asia Pacific College</li>
-                <li>Interested in Technology</li>
-                <li>Enjoys Online Games</li>
-                <li>Watches Formula 1</li>
-            </ul>
-        </aside>
 
         <section class="card interactive-info">
             <h2>Interactive Info</h2>
 
-            <div class="interactive-message">
-                <h3>Welcome!</h3>
+            <p id="demo">Welcome to Kian's Personal Website!</p>
+            <button type="button" onclick="myFunction()">Click Me</button>
 
-                <p id="infoMessage">
-                    Welcome to Kian's Personal Website!
-                </p>
+            <div class="favorites">
+                <div>
+                    <span>Favorite Sport</span>
+                    <p>Basketball</p>
+                </div>
 
-                <button type="button" onclick="updateInfo()">
-                    Click Me
-                </button>
+                <div>
+                    <span>Favorite Motorsport</span>
+                    <p>Formula 1</p>
+                </div>
+
+                <div>
+                    <span>Favorite Hobby</span>
+                    <p>Online Gaming</p>
+                </div>
             </div>
-
-            <div class="info-item">
-                <h3>My Favorite Sport</h3>
-                <p>Basketball</p>
-            </div>
-
-            <div class="info-item">
-                <h3>My Favorite Motorsport</h3>
-                <p>Formula 1</p>
-            </div>
-
-            <div class="info-item">
-                <h3>My Favorite Hobby</h3>
-                <p>Online Gaming</p>
-            </div>
-
         </section>
 
-    </div>
+        <section id="gallery" class="card">
+            <h2>My Picture Gallery</h2>
+
+            <div class="gallery">
+                <img src="Image%20(1).jpg"
+                     alt="Gallery Picture 1"
+                     @click="openImage('Image (1).jpg')">
+
+                <img src="Image%20(2).jpg"
+                     alt="Gallery Picture 2"
+                     @click="openImage('Image (2).jpg')">
+
+                <img src="Image%20(3).jpg"
+                     alt="Gallery Picture 3"
+                     @click="openImage('Image (3).jpg')">
+            </div>
+        </section>
+
+        <div v-if="selectedImage" class="image-modal"
+             @click.self="closeImage">
+
+            <button class="close-button" @click="closeImage">X</button>
+            <img :src="selectedImage" alt="Selected Gallery Image">
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Created by Kian Michael L. Tumasis | 2026</p>
+    </footer>
 
 </div>
-
-<footer class="footer">
-    <p>Created by Kian Michael L. Tumasis | 2026</p>
-</footer>
 
 <script src="js/myScript.js"></script>
 <script src="js/objects.js"></script>
 <script src="js/classes.js"></script>
 <script src="js/script.js"></script>
-
 <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
 <script src="js/vue.js"></script>
 
 </body>
 </html>
-```
