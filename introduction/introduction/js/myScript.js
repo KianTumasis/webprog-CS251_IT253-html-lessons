@@ -1,3 +1,4 @@
-function myFunction() {
-  document.getElementById("demo").innerHTML = "Paragraph changed.";
+function updateInfo() {
+    document.getElementById("infoMessage").innerHTML =
+        "Thanks for visiting my website! Enjoy exploring my interests and hobbies.";
 }
